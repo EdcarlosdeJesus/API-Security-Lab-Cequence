@@ -35,4 +35,4 @@ with a focus on Blue Team and SOC operations.
 
 Ed Carlos de Jesus
 
-Cybersecurity Student | Aspiring SOC Analyst | Blue Team
+Cybersecurity Analyst  | Blue Team
