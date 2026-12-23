@@ -105,18 +105,52 @@ matching the SSN format.
 This configuration supports sensitive data
 discovery and classification in API traffic.
 
-## 7. Security Recommendations
+### Evidence 04: API Request Simulation Using Postman
 
-Recommendations will be documented based on
-validated findings.
+![Postman SSN Request](../screenshots/04-postman-ssn-request.png)
 
-## 8. Conclusion
+#### Test Objective
 
-This laboratory aims to demonstrate how
-Cequence Security can support the identification
-and assessment of sensitive data exposure risks
-in API environments.
+Generate controlled API traffic containing an
+SSN-formatted value to evaluate sensitive data
+detection capabilities in Cequence Security.
 
-## Lab Status
+#### Test Environment
 
-In Progress
+- API Client: Postman
+- HTTP Method: POST
+- Endpoint: /anything/SNN
+- Content-Type: application/json
+- Test Data: SSN-formatted value
+- HTTP Response: 200 OK
+
+#### Test Execution
+
+A POST request was sent to the training API
+using Postman.
+
+The request body contained a JSON field named
+"SSN" with an SSN-formatted test value.
+
+The API returned an HTTP 200 OK response,
+confirming successful processing of the request.
+
+#### Security Analysis
+
+The request generated API traffic containing
+an SSN-formatted value.
+
+Cequence Security subsequently classified
+the SSN field as sensitive data in the
+monitored API endpoint.
+
+This test demonstrates how API traffic
+inspection can support sensitive data
+discovery and security monitoring.
+
+#### Conclusion
+
+The laboratory demonstrated the use of
+Postman to generate controlled API traffic
+and Cequence Security to identify
+sensitive data within API requests.
