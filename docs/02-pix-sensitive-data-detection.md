@@ -63,14 +63,14 @@ data classification within the API inventory.
 
 
 ## 6. Evidence
-### Evidence 02: Sensitive Data Expression
+### Evidence 01: Sensitive Data Expression
 
 ![PIX SDE Configuration](../screenshots/07-pix-endpoint-summary.png)
 
 The PIX_Key_Detection expression was enabled
 to identify PIX key patterns.
 
-### Evidence 04: Postman Request
+### Evidence 02: Postman Request
 
 ![Postman PIX Request](../screenshots/08-pix-postman-request.png)
 
