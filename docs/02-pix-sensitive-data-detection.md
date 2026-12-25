@@ -73,14 +73,14 @@ as containing sensitive data.
 
 ### Evidence 02: Sensitive Data Expression
 
-![PIX SDE Configuration](../screenshots/06-pix-sensitive-data-expression.png)
+![PIX SDE Configuration](../screenshots/07-pix-endpoint-summary.png)
 
 The PIX_Key_Detection expression was enabled
 to identify PIX key patterns.
 
 ### Evidence 03: API Endpoint Overview
 
-![PIX Endpoint Summary](../screenshots/07-pix-endpoint-summary.png)
+![PIX Endpoint Summary](../screenshots/06-pix-sensitive-data-expression.png)
 
 The endpoint inventory displayed sensitive
 data classification and security information.
