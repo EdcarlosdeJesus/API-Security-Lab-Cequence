@@ -99,25 +99,7 @@ The API returned HTTP 200 OK.
 The laboratory demonstrated how Cequence
 can identify PIX-related data in API traffic.
 
-The observed endpoint was labeled No Auth.
-
-However, this observation alone does not
-confirm an authentication vulnerability.
-
-Further validation would be required
-to determine whether sensitive information
-is improperly exposed.
-
-## 8. Security Recommendations
-
-- Review authentication requirements.
-- Validate authorization controls.
-- Minimize unnecessary sensitive data exposure.
-- Apply appropriate data masking.
-- Monitor endpoints processing financial data.
-- Investigate relevant security posture findings.
-
-## 9. Conclusion
+## 8. Conclusion
 
 This laboratory demonstrated the use of
 Cequence Security for identifying and
@@ -126,7 +108,3 @@ classifying PIX-related sensitive data.
 The results highlight the importance of
 API visibility, sensitive data monitoring,
 and security risk assessment.
-
-## Lab Status
-
-Completed: Initial Detection Analysis
