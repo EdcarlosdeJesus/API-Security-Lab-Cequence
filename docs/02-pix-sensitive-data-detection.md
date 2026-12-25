@@ -61,8 +61,6 @@ chavePix field with a frequency of 64%.
 These observations demonstrate sensitive
 data classification within the API inventory.
 
-No confirmed data exposure vulnerability
-was established by these screenshots.
 
 ## 6. Evidence
 
