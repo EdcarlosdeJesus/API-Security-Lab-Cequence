@@ -43,10 +43,6 @@ Example:
 The configured keywords provide context
 for identifying financial value fields.
 
-The regular expression alone does not
-confirm that a matched number represents
-a financial transaction.
-
 ## 4. Example Test Payload
 
 ```json
@@ -81,10 +77,6 @@ The experiment demonstrates how custom
 Sensitive Data Expressions can support
 financial-related field classification
 in API traffic.
-
-The detection result does not independently
-confirm a financial data leak or security
-vulnerability.
 
 ## 7. Conclusion
 
