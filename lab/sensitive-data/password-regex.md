@@ -70,10 +70,6 @@ Sensitive Data Expression can support
 password-related field classification
 in API traffic.
 
-A successful detection does not necessarily
-indicate a confirmed credential leak
-or authentication vulnerability.
-
 ## 7. Conclusion
 
 The Password_Detection rule demonstrates
