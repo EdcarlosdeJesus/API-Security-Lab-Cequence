@@ -34,7 +34,7 @@ detection results in the Cequence platform.
 
 ### Evidence 01: Password Detection Rule
 
-![Password Detection Rule](../screenshots/lab03-01-password-rule.png)
+![Password Detection Rule](../../screenshots/lab03-01-password-rule.png)
 
 A custom Sensitive Data Expression was configured
 in Cequence Security to identify password-related
@@ -65,7 +65,7 @@ a value is an actual password.
 
 ### Evidence 02: Postman API Request
 
-![Postman Request](../screenshots/lab03-02-postman-request.png)
+![Postman Request](../../screenshots/lab03-02-postman-request.png)
 
 A controlled HTTP POST request was sent to
 the training API using Postman.
@@ -99,7 +99,7 @@ by Cequence Security.
 
 ### Evidence 03: Sensitive Data Classification
 
-![Password Detection](../screenshots/lab03-03-password-detection.png)
+![Password Detection](../../screenshots/lab03-03-password-detection.png)
 
 Cequence Security identified the monitored
 endpoint as processing password-related data.
@@ -117,7 +117,7 @@ classification under Sensitive Data.
 
 ### Evidence 04: Response Data Analysis
 
-![Response Detection](../screenshots/lab03-04-response-detection.png)
+![Response Detection](../../screenshots/lab03-04-response-detection.png)
 
 The Cequence Response tab displayed the
 following field:
