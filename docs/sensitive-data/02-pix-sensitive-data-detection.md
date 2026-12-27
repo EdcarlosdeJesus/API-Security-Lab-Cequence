@@ -65,14 +65,14 @@ data classification within the API inventory.
 ## 6. Evidence
 ### Evidence 01: Sensitive Data Expression
 
-![PIX SDE Configuration](../screenshots/07-pix-endpoint-summary.png)
+![PIX SDE Configuration](../../screenshots/07-pix-endpoint-summary.png)
 
 The PIX_Key_Detection expression was enabled
 to identify PIX key patterns.
 
 ### Evidence 02: Postman Request
 
-![Postman PIX Request](../screenshots/08-pix-postman-request.png)
+![Postman PIX Request](../../screenshots/08-pix-postman-request.png)
 
 A controlled POST request was sent using
 Postman with synthetic PIX-related test data.
@@ -82,14 +82,14 @@ The API returned HTTP 200 OK.
 
 ### Evidence 03: PIX Key Detection
 
-![PIX Key Detection](../screenshots/05-pix-api-detection.png)
+![PIX Key Detection](../../screenshots/05-pix-api-detection.png)
 
 Cequence identified the chavePix field
 as containing sensitive data.
 
 ### Evidence 04: API Endpoint Overview
 
-![PIX Endpoint Summary](../screenshots/06-pix-sensitive-data-expression.png)
+![PIX Endpoint Summary](../../screenshots/06-pix-sensitive-data-expression.png)
 
 The endpoint inventory displayed sensitive
 data classification and security information.
