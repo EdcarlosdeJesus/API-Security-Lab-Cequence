@@ -90,9 +90,6 @@ All experiments are conducted in an
 authorized training environment using
 synthetic test data.
 
-Detection findings are not automatically
-considered confirmed vulnerabilities.
-
 ---
 
 ## 👨‍💻 Author
