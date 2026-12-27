@@ -35,7 +35,7 @@ validating the detection results.
 
 ### Evidence 01: Financial Value Detection Rule
 
-![Financial Value Rule](../screenshots/lab04-01-financial-rule.png)
+![Financial Value Rule](../../screenshots/lab04-01-financial-rule.png)
 
 A custom Sensitive Data Expression named
 Financial_Value was configured in Cequence Security.
@@ -71,7 +71,7 @@ a financial transaction.
 
 ### Evidence 02: Postman API Request
 
-![Postman Request](../screenshots/lab04-02-postman-request.png)
+![Postman Request](../../screenshots/lab04-02-postman-request.png)
 
 A controlled HTTP POST request was sent
 to the training API using Postman.
@@ -114,7 +114,7 @@ for analysis by Cequence Security.
 
 ### Evidence 03: Sensitive Data Classification
 
-![Response Detection](../screenshots/lab04-04-response-detection.png)
+![Response Detection](../../screenshots/lab04-04-response-detection.png)
 
 Cequence Security classified the monitored
 endpoint as processing financial-related data.
@@ -132,7 +132,7 @@ FINANCIA classification under Sensitive Data.
 
 ### Evidence 04: Response Data Analysis
 
-![Financial Detection](../screenshots/lab04-03-financial-detection.png)
+![Financial Detection](../../screenshots/lab04-03-financial-detection.png)
 
 The Cequence Response tab displayed
 the following field:
