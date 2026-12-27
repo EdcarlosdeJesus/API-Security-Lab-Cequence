@@ -45,8 +45,8 @@ keywords such as:
 
 ```json
 {
-  "destinatario": "Test User",
-  "pixkey": "test@example.com",
+  "destinatario": "Test Gomes",
+  "pixkey": "Test7368@mailteste.com",
   "valor": 1291
 }
 ```
@@ -67,10 +67,6 @@ classification associated with PIX keys.
 
 The custom Sensitive Data Expression supports
 the identification of PIX-related data patterns.
-
-Pattern matching alone does not confirm
-whether a detected value represents an
-active or valid PIX key.
 
 ## 7. Conclusion
 
