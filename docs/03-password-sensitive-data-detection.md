@@ -146,12 +146,6 @@ data associated with the monitored endpoint.
 The Response tab also identified the
 json.password field as sensitive.
 
-The endpoint was labeled "No Auth" and
-displayed a risk score of zero.
-
-These observations do not independently
-confirm a security vulnerability.
-
 The evidence demonstrates sensitive data
 identification and classification rather
 than confirmed credential exposure.
