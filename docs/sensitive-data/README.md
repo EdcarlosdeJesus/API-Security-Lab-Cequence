@@ -12,20 +12,23 @@ sensitive information in monitored API traffic.
 
 ## Completed Laboratories
 
-### LAB 01: SSN Detection
+### 🔐 [LAB 01: SSN Detection](./01-sensitive-data-detection.md)
+
 Detection of Social Security Number patterns
 in API traffic.
 
-### LAB 02: PIX Key Detection
+### 💳 [LAB 02: PIX Key Detection](./02-pix-sensitive-data-detection.md)
+
 Identification of PIX key data in API requests.
 
-### LAB 03: Password Detection
+### 🔑 [LAB 03: Password Detection](./03-password-sensitive-data-detection.md)
+
 Detection and classification of password-related
 fields in API traffic.
 
-### LAB 04: Financial Value Detection
-Identification of financial value patterns
-in API transactions.
+### 💰 [LAB 04: Financial Value Detection](./04-financial-value-detection.md)
+
+Identification of financial value patterns in API transactions.
 
 ## Tools and Technologies
 
