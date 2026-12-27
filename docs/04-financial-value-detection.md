@@ -114,7 +114,7 @@ for analysis by Cequence Security.
 
 ### Evidence 03: Sensitive Data Classification
 
-![Financial Detection](../screenshots/lab04-03-financial-detection.png)
+![Response Detection](../screenshots/lab04-04-response-detection.png)
 
 Cequence Security classified the monitored
 endpoint as processing financial-related data.
@@ -132,7 +132,7 @@ FINANCIA classification under Sensitive Data.
 
 ### Evidence 04: Response Data Analysis
 
-![Response Detection](../screenshots/lab04-04-response-detection.png)
+![Financial Detection](../screenshots/lab04-03-financial-detection.png)
 
 The Cequence Response tab displayed
 the following field:
@@ -162,10 +162,6 @@ field using the configured detection context.
 
 The endpoint was labeled "No Auth" and
 displayed a risk score of zero.
-
-These es sensitive data
-identification and classification rather
-than confirmed financial data exposure.
 
 ## 8. Conclusion
 
