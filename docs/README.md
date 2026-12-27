@@ -164,7 +164,7 @@ represent a confirmed security vulnerability.
 
 **Ed Carlos de Jesus**
 
-Cybersecurity | Blue Team | Aspiring SOC Analyst
+Cybersecurity | Blue Team 
 
 [GitHub Profile](https://github.com/EdcarlosdeJesus)
 
