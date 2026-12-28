@@ -140,9 +140,52 @@ displayed the Broken Authentication category.
 - Category: Broken Authentication
 - Enabled Rules: 32/32
 
-This evidence demonstrates configured
-risk coverage rather than a confirmed
-brute force detection event.
+### Evidence 06: Brute Force Rule Detection
+
+![Brute Force Rule Detection](../../screenshots/owasp01-bruteforce-rule-trigger.png)
+
+Cequence Security recorded an event associated
+with the custom brute force detection rule.
+
+**Triggered Rule:**
+
+`CR_Brute_Force_High_Velocity_Targeted_Account`
+
+**Observed Event Details:**
+
+- HTTP Method: POST
+- Endpoint: /anything/bruteforce
+- Username: admin
+- HTTP Status Code: 200
+- Mitigation Action: no-action
+
+The event details listed the custom brute
+force rule among the associated security rules.
+
+This evidence confirms that the rule was
+associated with the observed API transaction.
+
+It does not independently establish the
+number of actual failed authentication attempts.
+
+### Evidence 07: Security Event Details
+
+![Security Event Details](../../screenshots/owasp01-bruteforce-event-details.png)
+
+The Cequence event details displayed
+additional information about the monitored
+API transaction.
+
+**Security Observations:**
+
+- Custom brute force rule listed in the event.
+- Additional suspicious request indicators.
+- HTTP POST request associated with the endpoint.
+- No mitigation action recorded.
+
+These findings demonstrate security event
+visibility and rule-based classification
+within Cequence Security.
 
 ## 7. Security Analysis
 
@@ -154,10 +197,6 @@ The monitored endpoint was associated with
 the OWASP API Top 10 risk category.
 
 The observed risk score was 8.
-
-However, the available evidence does not
-independently confirm that the custom brute
-force rule triggered during the experiment.
 
 The results document rule configuration,
 controlled API testing, and security
