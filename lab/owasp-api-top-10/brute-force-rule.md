@@ -126,10 +126,6 @@ aggregate-based security rule.
 Cequence displayed the custom rule
 within the observed API event details.
 
-The available evidence does not independently
-establish the number of actual failed login
-attempts or confirm account compromise.
-
 ## 8. Conclusion
 
 This laboratory demonstrated practical
