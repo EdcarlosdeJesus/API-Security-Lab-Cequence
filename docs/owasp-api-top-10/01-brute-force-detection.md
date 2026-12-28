@@ -165,17 +165,6 @@ force rule among the associated security rules.
 This evidence confirms that the rule was
 associated with the observed API transaction.
 
-It does not independently establish the
-number of actual failed authentication attempts.
-
-### Evidence 07: Security Event Details
-
-![Security Event Details](../../screenshots/owasp01-bruteforce-event-details.png)
-
-The Cequence event details displayed
-additional information about the monitored
-API transaction.
-
 **Security Observations:**
 
 - Custom brute force rule listed in the event.
