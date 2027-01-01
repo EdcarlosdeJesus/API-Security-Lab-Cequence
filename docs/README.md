@@ -102,11 +102,11 @@ Summary of the experiment and its results.
  
 ## 📊 Project Progress
  
-| Category | Progress |
-|ction | 4 Labs Completed |
-| Technical Documentation | In Progress |
-| Detection Rule Validation | In Progress |
-| Security Analysis | In Progress |
+| Category |
+| Action | 4 Labs Completed |
+| Technical Documentation |
+| Detection Rule Validation | 
+| Security Analysis | 
  
 ---
  
@@ -138,12 +138,3 @@ Cybersecurity | Blue Team
  
 [GitHub Profile](https://github.com/EdcarlosdeJesus)
  
----
- 
-## 📌 Project Status
- 
-**Active Development**
- 
-This documentation will be expanded as
-additional Sensitive Data Detection laboratories
-are completed.
