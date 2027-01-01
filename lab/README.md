@@ -41,6 +41,4 @@ Only synthetic data should be published.
 Credentials, API tokens, and confidential
 information must not be included.
 
-## Status
 
-In Progress
