@@ -18,11 +18,6 @@ Contains synthetic JSON payloads and detection
 patterns used to evaluate Sensitive Data
 Expressions (SDE) in Cequence Security.
 
-### OWASP API Security Top 10
-
-Will contain controlled testing resources
-used during API security posture experiments.
-
 ## Tools
 
 - Cequence Security
